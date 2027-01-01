@@ -4,6 +4,10 @@ moodle-block_cohortspecifichtml
 Changes
 -------
 
+### Unreleased
+
+* 2027-01-01 - Align README.md and SECURITY.md with our organization's revised documentation standards.
+
 ### v4.5-r5
 
 * 2026-11-16 - Bugfix: Remove the cohort selection and its inversion from a block when a course is restored from a backup of another site, as the cohort IDs of the other site might point to unrelated cohorts. The block is not shown to anybody until it is configured again and a warning is added to the restore log. Restores, imports and duplications on the same site are not affected.
